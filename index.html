@@ -1,0 +1,1033 @@
+<!DOCTYPE html>
+<html lang="ka">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Kingdom</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <section class="page active" id="home">
+        <div class="hero">
+            <h1>My Kingdom/ჩემი სამეფო👑</h1>
+            <p>ჯადოსნური სივრცე ბავშვებისთვის</p>
+            <button class="btn" onclick="showPage('menu')">გაიგეთ მეტი</button>
+        </div>
+    </section>
+
+    <section class="page" id="menu">
+        <h2>მენიუ</h2>
+
+        <div class="grid">
+            <button class="card" onclick="showPage('offers')">პაკეტები</button>
+            <button class="card" onclick="showPage('characters')"> ზღაპრის გმირები</button>
+            <button class="card" onclick="showPage('extraMenu')">მენიუ</button>
+            <button class="card" onclick="showPage('services')">თემატური პროგრამები</button>
+            <button class="card" onclick="showPage('interior')">ინტერიერი</button>
+            <button class="card" onclick="showPage('location')">მდებარეობა</button>
+        </div>
+
+        <button class="back" onclick="showPage('home')">← უკან დაბრუნება</button>
+    </section>
+
+    <section class="page" id="offers">
+        <h2>სტანდარტული საბავშვო პროგრამა</h2>
+
+        <div class="offer-buttons">
+            <button onclick="openOffer('offer10')">10+1<br><span>350₾</span></button>
+            <button onclick="openOffer('offer15')">15+1<br><span>395₾</span></button>
+            <button onclick="openOffer('offer20')">20+1<br><span>495₾</span></button>
+            <button onclick="openOffer('offer25')">25+1<br><span>595₾</span></button>
+            <button onclick="openOffer('offer30')">30+1<br><span>695₾</span></button>
+            <button onclick="openOffer('offer35')">35+1<br><span>795₾</span></button>
+        </div>
+
+        <!-- 10+1 -->
+        <div class="offer-box" id="offer10">
+            <h3>10+1 — 350₾</h3>
+
+            <h4>📋 პროგრამაში შედის:</h4>
+            <ul>
+                <li> წამყვანი (ბიჭი ან გოგო თქვენი შერჩევით)</li>
+                <li>ატრაქციონები: სასრიალო, ზიპლაინი, რბილი აუზი</li>
+                <li>სამეფო გმირი (ვეზირი ან სეფექალი)</li>
+                <li>ტორტის ჩაქრობის ცერემონია</li>
+                <li>ტახტზე ასვლის და გვირგვინის დადგმის ცერემონია</li>
+                <li>ვარსკვლავის გახსნა</li>
+                <li>სასცენო ფეიერვერკი – 1 ცალი</li>
+                <li>ასაკზე მორგებული თამაშები</li>
+                <li>X-BOX და კარაოკე</li>
+                <li>ფოტოსესიის კუთხეები</li>
+                <li>პროფესიონალური ფოტო გადაღება</li>
+                <li>DJ მუსიკა</li>
+            </ul>
+
+            <h4>➕ დამატებითი ბავშვი</h4>
+            <p class="price-small">20₾</p>
+
+            <h4>🍕 საბავშვო მენიუ:</h4>
+            <ul>
+                <li>პიცა</li>
+                <li>ხაჭაპური</li>
+                <li>ფრი</li>
+                <li>მაფინი</li>
+                <li>კოკა-კოლა</li>
+            </ul>
+
+            <h4>🍕 მშობლების მენიუ:</h4>
+            <ul>
+                <li>პიცა – 1 ც (8 ნაჭრიანი)</li>
+                <li>მექსიკური სოუსით – 1 პორცია</li>
+                <li>კოკა-კოლა – 1 ლ</li>
+            </ul>
+        </div>
+
+        <!-- 15+1 -->
+        <div class="offer-box" id="offer15">
+            <h3>15+1 — 395₾</h3>
+
+            <h4>📋 პროგრამაში შედის:</h4>
+            <ul>
+                <li> წამყვანი (ბიჭი ან გოგო თქვენი შერჩევით)</li>
+                <li>ატრაქციონები: სასრიალო, ზიპლაინი, რბილი აუზი</li>
+                <li>სამეფო გმირი (ვეზირი ან სეფექალი)</li>
+                <li>ტორტის ჩაქრობის ცერემონია</li>
+                <li>ტახტზე ასვლის და გვირგვინის დადგმის ცერემონია</li>
+                <li>ვარსკვლავის გახსნა</li>
+                <li>სასცენო ფეიერვერკი – 1 ცალი</li>
+                <li>ასაკზე მორგებული თამაშები</li>
+                <li>X-BOX და კარაოკე</li>
+                <li>ფოტოსესიის კუთხეები</li>
+                <li>პროფესიონალური ფოტო გადაღება</li>
+                <li>DJ მუსიკა</li>
+            </ul>
+
+            <h4>➕ დამატებითი ბავშვი</h4>
+            <p class="price-small">20₾</p>
+
+            <h4>🍕 საბავშვო მენიუ:</h4>
+            <ul>
+                <li>პიცა</li>
+                <li>ხაჭაპური</li>
+                <li>ფრი</li>
+                <li>მაფინი</li>
+                <li>კოკა-კოლა</li>
+            </ul>
+
+            <h4>🍕 მშობლების მენიუ:</h4>
+            <ul>
+                <li>პიცა – 1 ც (8 ნაჭრიანი)</li>
+                <li>მექსიკური სოუსით – 1 პორცია</li>
+                <li>კოკა-კოლა – 1 ლ</li>
+            </ul>
+        </div>
+
+        <!-- 20+1 -->
+        <div class="offer-box" id="offer20">
+            <h3>20+1 — 495₾</h3>
+
+            <h4>📋 პროგრამაში შედის:</h4>
+            <ul>
+                <li> წამყვანი (ბიჭი ან გოგო თქვენი შერჩევით)</li>
+                <li>ატრაქციონები: სასრიალო, ზიპლაინი, რბილი აუზი</li>
+                <li>სამეფო გმირი (ვეზირი ან სეფექალი)</li>
+                <li>ტორტის ჩაქრობის ცერემონია</li>
+                <li>ტახტზე ასვლის და გვირგვინის დადგმის ცერემონია</li>
+                <li>ვარსკვლავის გახსნა</li>
+                <li>სასცენო ფეიერვერკი – 1 ცალი</li>
+                <li>ასაკზე მორგებული თამაშები</li>
+                <li>X-BOX და კარაოკე</li>
+                <li>ფოტოსესიის კუთხეები</li>
+                <li>პროფესიონალური ფოტო გადაღება</li>
+                <li>DJ მუსიკა</li>
+            </ul>
+
+            <h4>➕ დამატებითი ბავშვი</h4>
+            <p class="price-small">20₾</p>
+
+            <h4>🍕 საბავშვო მენიუ:</h4>
+            <ul>
+                <li>პიცა</li>
+                <li>ხაჭაპური</li>
+                <li>ფრი</li>
+                <li>მაფინი</li>
+                <li>კოკა-კოლა</li>
+            </ul>
+
+            <h4>🍕 მშობლების მენიუ:</h4>
+            <ul>
+                <li>პიცა – 1 ც (8 ნაჭრიანი)</li>
+                <li>ხაჭაპური – 1 ც (8 ნაჭრიანი)</li>
+                <li>მექსიკური სოუსით – 1 პორცია</li>
+                <li>კოკა-კოლა – 1 ლ</li>
+            </ul>
+        </div>
+
+        <!-- 25+1 -->
+        <div class="offer-box" id="offer25">
+            <h3>25+1 — 595₾</h3>
+
+            <h4>📋 პროგრამაში შედის:</h4>
+            <ul>
+                <li> წამყვანი (ბიჭი ან გოგო თქვენი შერჩევით)</li>
+                <li>ატრაქციონები: სასრიალო, ზიპლაინი, რბილი აუზი</li>
+                <li>სამეფო გმირი (ვეზირი ან სეფექალი)</li>
+                <li>ტორტის ჩაქრობის ცერემონია</li>
+                <li>ტახტზე ასვლის და გვირგვინის დადგმის ცერემონია</li>
+                <li>ვარსკვლავის გახსნა</li>
+                <li>სასცენო ფეიერვერკი – 1 ცალი</li>
+                <li>ასაკზე მორგებული თამაშები</li>
+                <li>X-BOX და კარაოკე</li>
+                <li>ფოტოსესიის კუთხეები</li>
+                <li>პროფესიონალური ფოტო გადაღება</li>
+                <li>DJ მუსიკა</li>
+            </ul>
+
+            <h4>➕ დამატებითი ბავშვი</h4>
+            <p class="price-small">20₾</p>
+
+            <h4>🍕 საბავშვო მენიუ:</h4>
+            <ul>
+                <li>პიცა</li>
+                <li>ხაჭაპური</li>
+                <li>ფრი</li>
+                <li>მაფინი</li>
+                <li>კოკა-კოლა</li>
+            </ul>
+
+            <h4>🍕 მშობლების მენიუ:</h4>
+            <ul>
+                <li>პიცა – 1 ც (8 ნაჭრიანი)</li>
+                <li>ხაჭაპური – 1 ც (8 ნაჭრიანი)</li>
+                <li>ლობიანი – 1 ც (8 ნაჭრიანი)</li>
+                <li>მექსიკური სოუსით – 1 პორცია</li>
+                <li>კოკა-კოლა – 1 ლ</li>
+            </ul>
+        </div>
+
+        <!-- 30+1 -->
+        <div class="offer-box" id="offer30">
+            <h3>30+1 — 695₾</h3>
+
+            <h4>📋 პროგრამაში შედის:</h4>
+            <ul>
+                <li> წამყვანი (ბიჭი ან გოგო თქვენი შერჩევით)</li>
+                <li>ატრაქციონები: სასრიალო, ზიპლაინი, რბილი აუზი</li>
+                <li>სამეფო გმირი (ვეზირი ან სეფექალი)</li>
+                <li>ტორტის ჩაქრობის ცერემონია</li>
+                <li>ტახტზე ასვლის და გვირგვინის დადგმის ცერემონია</li>
+                <li>ვარსკვლავის გახსნა</li>
+                <li>სასცენო ფეიერვერკი – 1 ცალი</li>
+                <li>ასაკზე მორგებული თამაშები</li>
+                <li>X-BOX და კარაოკე</li>
+                <li>ფოტოსესიის კუთხეები</li>
+                <li>პროფესიონალური ფოტო გადაღება</li>
+                <li>DJ მუსიკა</li>
+            </ul>
+
+            <h4>➕ დამატებითი ბავშვი</h4>
+            <p class="price-small">20₾</p>
+
+            <h4>🍕 საბავშვო მენიუ:</h4>
+            <ul>
+                <li>პიცა</li>
+                <li>ხაჭაპური</li>
+                <li>ფრი</li>
+                <li>მაფინი</li>
+                <li>კოკა-კოლა</li>
+            </ul>
+
+            <h4>🍕 მშობლების მენიუ:</h4>
+            <ul>
+                <li>პიცა – 1 ც (8 ნაჭრიანი)</li>
+                <li>ხაჭაპური – 1 ც (8 ნაჭრიანი)</li>
+                <li>ლობიანი – 1 ც (8 ნაჭრიანი)</li>
+                <li>მექსიკური სოუსით – 1 პორცია</li>
+                <li>კოკა-კოლა – 1 ლ</li>
+            </ul>
+        </div>
+
+        <!-- 35+1 -->
+        <div class="offer-box" id="offer35">
+            <h3>35+1 — 695₾</h3>
+
+            <h4>📋 პროგრამაში შედის:</h4>
+            <ul>
+                <li> წამყვანი (ბიჭი ან გოგო თქვენი შერჩევით)</li>
+                <li>ატრაქციონები: სასრიალო, ზიპლაინი, რბილი აუზი</li>
+                <li>სამეფო გმირი (ვეზირი ან სეფექალი)</li>
+                <li>ტორტის ჩაქრობის ცერემონია</li>
+                <li>ტახტზე ასვლის და გვირგვინის დადგმის ცერემონია</li>
+                <li>ვარსკვლავის გახსნა</li>
+                <li>სასცენო ფეიერვერკი – 1 ცალი</li>
+                <li>ასაკზე მორგებული თამაშები</li>
+                <li>X-BOX და კარაოკე</li>
+                <li>ფოტოსესიის კუთხეები</li>
+                <li>პროფესიონალური ფოტო გადაღება</li>
+                <li>DJ მუსიკა</li>
+            </ul>
+
+            <h4>➕ დამატებითი ბავშვი</h4>
+            <p class="price-small">20₾</p>
+
+            <h4>🍕 საბავშვო მენიუ:</h4>
+            <ul>
+                <li>პიცა</li>
+                <li>ხაჭაპური</li>
+                <li>ფრი</li>
+                <li>მაფინი</li>
+                <li>კოკა-კოლა</li>
+            </ul>
+
+            <h4>🍕 მშობლების მენიუ:</h4>
+            <ul>
+                <li>პიცა – 1 ც (8 ნაჭრიანი)</li>
+                <li>ხაჭაპური – 1 ც (8 ნაჭრიანი)</li>
+                <li>ლობიანი – 1 ც (8 ნაჭრიანი)</li>
+                <li>მექსიკური სოუსით – 1 პორცია</li>
+                <li>კოკა-კოლა – 1 ლ</li>
+            </ul>
+        </div>
+
+        <button class="back" onclick="showPage('menu')">← მენიუში დაბრუნება</button>
+    </section>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <section class="page" id="characters">
+        <h2>ზღაპრის გმირები</h2>
+        <p>გმირის ფასი-50₾ </p>
+        <p>გმირი დარბაზში რჩება 30წთ</p>
+
+        <div class="characters-grid">
+
+            <div class="character-card">
+                <img src="./DSC_6457.jpg" alt="ჰალკი">
+                <h3>ჰალკი</h3>
+
+            </div>
+
+            <div class="character-card">
+                <img src="./DSC_6463.jpg" alt="ქრაი ბეიბი">
+                <h3>ქრაი ბეიბი</h3>
+
+            </div>
+
+            <div class="character-card">
+                <img src="./DSC_6470.jpg" alt="ჯირაფი">
+                <h3>ჟირაფი</h3>
+
+            </div>
+
+            <div class="character-card">
+                <img src="./DSC_6472.jpg" alt="კუნინძა">
+                <h3>კუნინძა</h3>
+
+            </div>
+
+            <div class="character-card">
+                <img src="./DSC_6480.jpg" alt="ბეტმენი">
+                <h3>ბეტმენი</h3>
+
+            </div>
+
+            <div class="character-card">
+                <img src="./DSC_6483.jpg" alt="კაპიტანი ამერიკა">
+                <h3>კაპიტანი ამერიკა</h3>
+
+            </div>
+
+            <div class="character-card">
+                <img src="./DSC_6492.jpg" alt="მოანა">
+                <h3>მოანა</h3>
+
+            </div>
+
+            <div class="character-card">
+                <img src="./DSC_6495.jpg" alt="მიკი მინი და დაკი">
+                <h3>მინი მიკი და დაკი</h3>
+
+            </div>
+
+
+
+
+            <div class="character-card">
+                <img src="./DSC_6500.jpg" alt="სონიკი">
+                <h3>სონიკი</h3>
+
+            </div>
+
+            <div class="character-card">
+                <img src="./DSC_6647.jpg" alt="ოლაფი">
+                <h3>ოლაფი</h3>
+
+
+
+            </div>
+            <div class="character-card">
+                <img src="./DSC_6721.jpg" alt="ელზა">
+                <h3>ელზა</h3>
+
+            </div>
+            <div class="character-card">
+                <img src="./DSC_7152.jpg" alt="ლოლი">
+                <h3>ლოლი</h3>
+
+            </div>
+
+            <div class="character-card">
+                <img src="./DSC_7158.jpg" alt="კონკია">
+                <h3>კონკია</h3>
+
+            </div>
+            <div class="character-card">
+                <img src="./DSC_7160.jpg" alt="ფიფქია">
+                <h3>ფიფქია</h3>
+
+            </div>
+
+            <div class="character-card">
+                <img src="./DSC_7930.jpg" alt="ავრორა">
+                <h3>ავრორა</h3>
+
+            </div>
+            <div class="character-card">
+                <img src="./DSC_7935.jpg" alt="სუპერმენი">
+                <h3>სუპერმენი</h3>
+
+            </div>
+            <div class="character-card">
+                <img src="./DSC_7940.jpg" alt="ანა">
+                <h3>ანა</h3>
+
+            </div>
+            <div class="character-card">
+                <img src="./DSC_7945.jpg" alt="ბარბი">
+                <h3>ბარბი</h3>
+
+            </div>
+            <div class="character-card">
+                <img src="./DSC_7949.jpg" alt="არიელი">
+                <h3>არიელი</h3>
+
+            </div>
+            <div class="character-card">
+                <img src="./DSC_7961.jpg" alt="რამპუნცელი">
+                <h3>რამპუნცელი</h3>
+
+            </div>
+            <div class="character-card">
+                <img src="./DSC_7970.jpg" alt="მირაბელი">
+                <h3>მირაბელი</h3>
+
+            </div>
+            <div class="character-card">
+                <img src="./DSC_7977.jpg" alt="ვენსდეი">
+                <h3>ვენსდეი</h3>
+
+            </div>
+            <div class="character-card">
+                <img src="./DSC_7982.jpg" alt="ვეზირი და სეფექალი">
+                <h3>ვეზირი და სეფექალი</h3>
+
+            </div>
+            <div class="character-card">
+                <img src="./0872e280-e666-46aa-8718-75cfab6949b8.jpg" alt="ნიკი და ჯუდი">
+                <h3>ნიკი და ჯუდი</h3>
+
+            </div>
+
+            <div class="character-card">
+                <img src="./1b4380b8-6904-40f4-9a04-e22b9a4b5fe6.jpg" alt="ბელი">
+                <h3>ბელი</h3>
+
+            </div>
+
+            <div class="character-card">
+                <img src="./9493de0a-4e7a-4753-80d3-2fcd93a53a36.jpg" alt="სპაიდერმენი">
+                <h3>სპაიდერმენი</h3>
+
+            </div>
+
+            <div class="character-card">
+                <img src="./f4380b73-09e7-4b63-ab9c-54096a1c8264.jpg" alt="სტიჩი">
+                <h3>სტიჩი</h3>
+
+            </div>
+
+            <div class="character-card">
+                <img src="./კ პოპ.jpg" alt="k-pop">
+                <h3>k-pop</h3>
+                <p>რომელიმე ერთი-70₾ სამივე-170₾</p>
+            </div>
+        </div>
+
+        <button class="back" onclick="showPage('menu')">← მენიუში დაბრუნება</button>
+    </section>
+
+
+
+
+
+
+
+
+
+    <section class="page" id="extraMenu">
+        <h2>დამატებითი მენიუ</h2>
+
+        <div class="menu-type-buttons">
+            <button onclick="openFoodMenu('drinksMenu')">ბარი</button>
+            <button onclick="openFoodMenu('foodMenu')">სამზარეულო</button>
+        </div>
+
+        <div class="food-box" id="drinksMenu">
+            <h3>სასმელები</h3>
+            <p>სასმლის შემოტანის შემთხვევაში ერთ ბოთლს ადგილზე შეიძენთ!</p>
+
+            <div class="menu-row"><span>ხსნადი ყავა</span><b>3₾</b></div>
+            <div class="menu-row"><span>ყავა თურქული</span><b>3₾</b></div>
+            <div class="menu-row"><span>ჩაი</span><b>3₾</b></div>
+            <div class="menu-row"><span>წვენი</span><b>8₾</b></div>
+            <div class="menu-row"><span>წყალი 0.5ლ</span><b>2₾</b></div>
+            <div class="menu-row"><span>კოკა-კოლა 1ლ</span><b>5₾</b></div>
+            <div class="menu-row"><span>კოკა-კოლა 0.5ლ</span><b>2.50₾</b></div>
+            <div class="menu-row"><span>მინერალური წყალი</span><b>3₾</b></div>
+
+            <h3 class="small-title">ალკოჰოლური სასმელები</h3>
+
+            <div class="menu-row"><span>შამპანური ბაგრატიონი</span><b>23₾</b></div>
+            <div class="menu-row"><span>საფერავი 0.7ლ</span><b>26₾</b></div>
+            <div class="menu-row"><span>ქინძმარაული 0.7ლ</span><b>35₾</b></div>
+            <div class="menu-row"><span>თეთრი ღვინო 0.7ლ</span><b>21₾</b></div>
+            <div class="menu-row"><span>სარაჯიშვილი ⭐ 0.5ლ</span><b>35₾</b></div>
+            <div class="menu-row"><span>სარაჯიშვილი ⭐⭐ 0.5ლ</span><b>45₾</b></div>
+        </div>
+
+        <div class="food-box" id="foodMenu">
+            <h3>საჭმელები</h3>
+
+            <div class="menu-row"><span>ლობიანი</span><b>15₾</b></div>
+            <div class="menu-row"><span>იმერული ხაჭაპური</span><b>18₾</b></div>
+            <div class="menu-row"><span>მეგრული ხაჭაპური</span><b>23₾</b></div>
+            <div class="menu-row"><span>სამეფო ხაჭაპური</span><b>26₾</b></div>
+            <div class="menu-row"><span>პეპერონი</span><b>23₾</b></div>
+            <div class="menu-row"><span>მარგარიტა</span><b>21₾</b></div>
+            <div class="menu-row"><span>პიცა ლორით</span><b>23₾</b></div>
+            <div class="menu-row"><span>სამარხვო პიცა</span><b>20₾</b></div>
+
+            <h3 class="small-title">კერძები</h3>
+
+            <div class="menu-row"><span>ფენოვანი ჰოთ-დოგი</span><b>3₾</b></div>
+            <div class="menu-row"><span>ხორციანი ბლინი</span><b>2₾</b></div>
+            <div class="menu-row"><span>ქათმის ნაგეტსი</span><b>12₾</b></div>
+            <div class="menu-row"><span>კარტოფილი ფრი</span><b>9₾</b></div>
+            <div class="menu-row"><span>კარტოფილი მექსიკურად</span><b>12₾</b></div>
+
+            <h3 class="small-title">სალათები</h3>
+
+            <div class="menu-row"><span>ცეზარი</span><b>20₾</b></div>
+            <div class="menu-row"><span>ბერძნული</span><b>18₾</b></div>
+            <div class="menu-row"><span>სეზონური ხილი</span><b>23₾</b></div>
+        </div>
+
+        <button class="back" onclick="showPage('menu')">← უკან დაბრუნება</button>
+    </section>
+
+
+
+
+
+
+
+
+    <section class="page" id="services">
+        <h2>თემატურიპროგრამები</h2>
+
+        <div class="services-grid">
+
+            <div class="service-card">
+
+                <img src="./პროგრამების პოტოები/4f51c652-078e-4f52-bf5d-e53ecbba3118.jpg" alt="ფეხბურთი">
+
+                <h3>ფეხბურთის პროგრამა</h3>
+                <p class="price">140₾</p>
+                <p></p>
+
+                <button class="more-btn" onclick="toggleService(this)">ნახვა</button>
+
+                <div class="service-details">
+
+                    <h4>წამყვანები</h4>
+                    <li>წამყვანი</li>
+                    <li>მწვრთნელი</li>
+                    <li>მსაჯი</li>
+
+                    <h4>თამაშის მიმდინარეობა:</h4>
+                    <ul>
+                        <li>ბავშვები იყოფიან ორ გუნდად და ირჩევენ ფორმებს</li>
+                        <li>თემატური შეჯიბრებები</li>
+                    </ul>
+
+                    <h4>თამაშის მიზანი:</h4>
+                    <ul>
+                        <li>მოვიპოვოთ თასი</li>
+                        <li>და იუბილარს გადავცეთ მედალი</li>
+                    </ul>
+
+                    <h4>პროგრამაში შედის:</h4>
+                    <ul>
+                        <li>საქართველოს დროშის საზეიმო შემოტანა და საქართველოს ჰიმნი</li>
+
+                        <li>ტორტის ჩაქრობის ცერემონია</li>
+                        <li> ჩემპიონთა თასის და მედლის გადაცემის ცერემონია</li>
+                        <li>ვარსკვლავის გახსნა ⭐</li>
+                        <li>სასცენო ფეიერვერკი 🎆</li>
+
+
+                    </ul>
+
+                    <h4>საჩუქარი:</h4>
+                    <ul>
+
+                        <li>მოსაწვევი</li>
+                    </ul>
+
+                </div>
+            </div>
+            <div class="service-card">
+
+                <img src="./rampunceli.jpg" alt="რაპუნცელი">
+
+                <h3>👑 რაპუნცელის პროგრამა</h3>
+                <p class="price">130₾</p>
+                <p>რაპუნცელი და იუჯინი, თემატური თამაში და ზღაპრული ატმოსფერო.</p>
+
+                <button class="more-btn" onclick="toggleService(this)">ნახვა</button>
+
+                <div class="service-details">
+
+                    <h4>წამყვანები</h4>
+                    <ul>
+                        <li>წამყვანი</li>
+                        <li>რაპუნცელი</li>
+                        <li>იუჯინი</li>
+                    </ul>
+
+                    <h4>თამაშის მიზანი:</h4>
+                    <ul>
+                        <li>დაკარგული გვირგვინის დაბრუნება 👑</li>
+                    </ul>
+
+                    <h4>თამაშის მიმდინარეობა:</h4>
+                    <ul>
+                        <li>ბიჭები ეხმარებიან იუჯინს</li>
+                        <li>გოგონები ეხმარებიან რაპუნცელს</li>
+                        <li>ერთად გადალახავენ დაბრკოლებებს</li>
+                        <li>აბრუნებენ კუთვნილ გვირგვინს</li>
+                    </ul>
+
+                    <h4>პროგრამაში შედის:</h4>
+                    <ul>
+                        <li>ტორტის ჩაქრობის ცერემონია</li>
+                        <li>ტახტზე ასვლის და გვირგვინის დადგმის ცერემონია</li>
+                        <li>ვარსკვლავის გახსნა ⭐</li>
+                        <li>სასცენო ფეიერვერკი 🎆</li>
+
+                    </ul>
+
+                    <h4>საჩუქარი:</h4>
+                    <ul>
+
+                        <li>მოსაწვევი</li>
+                    </ul>
+
+                </div>
+            </div>
+
+            <div class="service-card">
+
+                <div class="badge">TOP</div>
+
+                <img src="./princesebi.jpg" alt="პრინცესების მეჯლისი">
+
+                <h3>👑 პრინცესების მეჯლისი</h3>
+                <p class="price">195₾</p>
+                <p>პრინცესების ზღაპრული მეჯლისი, თამაშები და სამეფო ცერემონიები.</p>
+
+                <button class="more-btn" onclick="toggleService(this)">ნახვა</button>
+
+                <div class="service-details">
+
+                    <h4>წამყვანი და გმირები:</h4>
+                    <ul>
+                        <li>წამყვანი</li>
+                        <li>კოსტუმირებული ანიმატორი — პრინცი</li>
+                        <li>თქვენს მიერ შერჩეული ორი პრინცესა:კონკია,ბელი.ფიფქია,ავრორა,არიელი</li>
+
+                    </ul>
+
+                    <h4>პროგრამაში შედის:</h4>
+                    <ul>
+                        <li>თემატური თამაშები 🎀</li>
+                        <li>ტორტის ჩაქრობის ცერემონია 🎂</li>
+                        <li>ტახტზე ასვლის და გვირგვინის დადგმის ცერემონია 👑</li>
+                        <li>პრინცის და იუბილარის სასცენო ცეკვა (სურვილის შემთხვევაში)</li>
+                        <li>ქაღალდების შოუ 🎊</li>
+                        <li>ვარსკვლავის გახსნა ⭐</li>
+                        <li>სასცენო ფეიერვერკი 🎆</li>
+                    </ul>
+
+                    <h4>საჩუქარი:</h4>
+                    <ul>
+
+                        <li>მოსაწვევი</li>
+                    </ul>
+
+                </div>
+            </div>
+
+            <div class="service-card">
+
+                <img src="./yinulis dedofala.jpg" alt="ფროუზენი">
+
+                <h3>❄️ ფროუზენის პროგრამა</h3>
+                <p class="price">160₾</p>
+                <p>ელზა, ანა და ოლაფი — ყინულის მაგია და ზღაპრული შოუ ბავშვებისთვის.</p>
+
+                <button class="more-btn" onclick="toggleService(this)">ნახვა</button>
+
+                <div class="service-details">
+
+                    <h4>წამყვანი და გმირები:</h4>
+                    <ul>
+                        <li>წამყვანი</li>
+                        <li>ელზა</li>
+                        <li>ანა</li>
+                        <li>ოლაფი</li>
+                    </ul>
+
+                    <h4>პროგრამაში შედის:</h4>
+                    <ul>
+                        <li>თემატური თამაშები</li>
+                        <li>ტორტის ჩაქრობის ცერემონია 🎂</li>
+                        <li>ტახტზე ასვლის და გვირგვინის დადგმის ცერემონია 👑</li>
+                        <li>ვარსკვლავის გახსნა ⭐</li>
+                        <li>სასცენო ფეიერვერკი 🎆</li>
+                    </ul>
+
+                    <h4>საჩუქარი:</h4>
+                    <ul>
+                        <li>მოსაწვევი</li>
+                    </ul>
+
+                </div>
+            </div>
+            <div class="service-card">
+
+                <div class="badge">TOP</div>
+
+                <img src="./samefo kari.jpg" alt="სამეფო კარის თამაშები">
+
+                <h3>👑 სამეფო კარის თამაშები</h3>
+                <p class="price">150₾</p>
+                <p>სამეფო ატმოსფერო, ვეზირი და სეფექალი, თამაშები და გვირგვინის ცერემონია.</p>
+
+                <button class="more-btn" onclick="toggleService(this)">ნახვა</button>
+
+                <div class="service-details">
+
+                    <h4>წამყვანი და გმირები:</h4>
+                    <ul>
+                        <li>წამყვანი</li>
+                        <li>ვეზირი</li>
+                        <li>სეფექალი</li>
+                    </ul>
+
+                    <h4>თამაშის მიზანი:</h4>
+                    <ul>
+                        <li>იუბილარს გადავცეთ საიდუმლო გასაღები 🔑</li>
+                        <li>დაედგას სამეფო გვირგვინი 👑</li>
+                    </ul>
+
+                    <h4>თამაშის მიმდინარეობა:</h4>
+                    <ul>
+                        <li>ბავშვები იყოფიან ორ სამეფოდ</li>
+                        <li>ირჩევენ სამეფოს გერბებს</li>
+                        <li>შეჯიბრებების გავლა</li>
+                        <li>გამარჯვებული სამეფო გადასცემს გასაღებს</li>
+                        <li>იხსნება სამეფო ზარდახშა</li>
+                    </ul>
+
+                    <h4>პროგრამაში შედის:</h4>
+                    <ul>
+                        <li>ქაღალდების შოუ 🎊</li>
+                        <li>ტახტზე ასვლის და გვირგვინის დადგმის ცერემონია 👑</li>
+                        <li>მეფედ/დედოფლად კურთხევის ცერემონია</li>
+                        <li>ვარსკვლავის გახსნა ⭐</li>
+                        <li>სასცენო ფეიერვერკი 🎆</li>
+                    </ul>
+                    <h4>საჩუქარი:</h4>
+                    <ul>
+                        <li>მოსაწვევი</li>
+                    </ul>
+
+                </div>
+            </div>
+            <div class="service-card">
+
+                <div class="badge">TOP</div>
+
+                <img src="./supermenebi.jpg" alt="მარველი">
+
+                <h3>🦸‍♂️ სუპერგმირები პროგრამა</h3>
+                <p class="price">160₾</p>
+                <p>სუპერგმირები, ენერგიული თამაშები და შთამბეჭდავი შოუ ბავშვებისთვის.</p>
+
+                <button class="more-btn" onclick="toggleService(this)">ნახვა</button>
+
+                <div class="service-details">
+
+                    <h4>წამყვანი და გმირები:</h4>
+                    <ul>
+                        <li>წამყვანი</li>
+                        <li> თქვენს მიერ არჩეული 3 სუპერგმირი: სპაიდერმენი,ბეტმენი,ჰალკი,კუნინძა,კაპიტანი
+                            ამერიკა,სუპერმენი.</li>
+
+                    </ul>
+
+                    <h4>პროგრამაში შედის:</h4>
+                    <ul>
+                        <li>თემატური თამაშები 🦸‍♂️</li>
+                        <li>ტახტზე ასვლის და გვირგვინის დადგმის ცერემონია 👑</li>
+                        <li>ტორტის ჩაქრობის ცერემონია 🎂</li>
+                        <li>ვარსკვლავის გახსნა ⭐</li>
+                        <li>სასცენო ფეიერვერკი 🎆</li>
+                        <li>ქაღალდების შოუ 🎊</li>
+                    </ul>
+
+                    <h4>საჩუქარი:</h4>
+                    <ul>
+                        <li>რილსი</li>
+                        <li>მოსაწვევი</li>
+                    </ul>
+
+                </div>
+            </div>
+            <div class="service-card">
+
+                <div class="badge">TOP</div>
+
+                <img src="./haripoteri.jpg" alt="ჰარი პოტერი">
+
+                <h3>🪄 ჰარი პოტერის პროგრამა</h3>
+                <p class="price">150₾</p>
+                <p>ჯადოსნური თავგადასავალი ჰოგვორტსის სამყაროში და ქიმიური შოუ.</p>
+
+                <button class="more-btn" onclick="toggleService(this)">ნახვა</button>
+
+                <div class="service-details">
+
+                    <h4>წამყვანი და გმირები:</h4>
+                    <ul>
+                        <li>წამყვანი</li>
+                        <li>ჰარი პოტერი</li>
+                        <li>ჰერმიონა</li>
+                    </ul>
+
+                    <h4>თამაშის მიზანი:</h4>
+                    <ul>
+                        <li>ჯადოსნური ჯოხის მოპოვება 🪄</li>
+                        <li>ფერად ქიმიურ ექსპერიმენტში ჩართვა</li>
+                    </ul>
+
+                    <h4>თამაშის მიმდინარეობა:</h4>
+                    <ul>
+                        <li>ჰოგვორტსის მისაღები გამოცდებისთვის მომზადება</li>
+                        <li>ქვიდიჩის შეჯიბრი 🧹</li>
+                        <li>საფინალო ქვიზი მშობლების დახმარებით</li>
+                        <li>ჯადოსნური წიგნის გახსნა 📖</li>
+                    </ul>
+                    <h4>პროგრამაში შედის:</h4>
+                    <ul>
+                        <li>თემატური თამაშები 🦸‍♂️</li>
+                        <li>ტახტზე ასვლის და გვირგვინის დადგმის ცერემონია 👑</li>
+                        <li>ტორტის ჩაქრობის ცერემონია 🎂</li>
+                        <li>ვარსკვლავის გახსნა ⭐</li>
+                        <li>სასცენო ფეიერვერკი 🎆</li>
+                        <li>ქაღალდების შოუ 🎊</li>
+                    </ul>
+                    <h4>ფინალი:</h4>
+                    <ul>
+                        <li>გამარჯვებული იუბილარი ხდება ფერადი ქიმიური შოუს მთავარი მონაწილე 🎨</li>
+                    </ul>
+
+                    <h4>საჩუქარი:</h4>
+                    <ul>
+
+                        <li>მოსაწვევი</li>
+                    </ul>
+
+
+
+
+                </div>
+            </div>
+            <div class="service-card">
+
+                <h3>ჯამბაზი</h3>
+                <p class="price">100₾</p>
+            </div>
+            <div class="service-card">
+
+                <h3>ილუზიონისტი</h3>
+                <p class="price">130₾</p>
+            </div>
+            <div class="service-card">
+
+                <h3>ძაღლების შოუ</h3>
+                <p class="price">200₾</p>
+            </div>
+            <div class="service-card">
+
+                <h3>საპნის ბუშტების შოუ</h3>
+                <p class="price">170₾</p>
+            </div>
+            <div class="service-card">
+
+                <h3>ქაღალდების შოუ</h3>
+                <p class="price">170₾</p>
+
+            </div>
+            <div class="service-card">
+
+                <h3>კოქტეილ შოუ</h3>
+                <p class="price">170₾</p>
+            </div>
+            <div class="service-card">
+                <h3>რობოტი</h3>
+                <p class="price">150₾</p>
+            </div>
+            <div class="service-card">
+
+                <h3>რუსულენოვანი წამყვანი</h3>
+                <p class="price">70₾</p>
+            </div>
+            <div class="service-card">
+                <h3>ფეიერვერკი</h3>
+                <p class="price">1ც 20₾</p>
+            </div>
+            <div class="service-card">
+                <h3>ვიდეო რილსი</h3>
+                <p class="price">40</p>
+            </div>
+
+            <div class="service-card">
+                <h3>სახის მოხატვა</h3>
+                <p class="price">50₾</p>
+            </div>
+            <div class="service-card">
+
+                <h3>მედია ყარიმელის კალიგრაფიული ნამუშევარი</h3>
+                <p class="price">50₾</p>
+
+            </div>
+            <div class="service-card">
+
+                <h3>ზალიკო სულაკაურის კარიკატურა</h3>
+                <p class="price">80₾</p>
+
+            </div>
+
+            <div class="service-card">
+                <h3>ვიდეო გადაღება</h3>
+                <p class="price">120₾</p>
+            </div>
+            <div class="service-card">
+
+                <h3>ილუზიონისტი</h3>
+                <p class="price">130₾</p>
+            </div>
+
+
+
+        </div>
+
+
+        <button class="back" onclick="showPage('menu')">← უკან დაბრუნება</button>
+    </section>
+
+
+
+
+
+
+
+
+
+    <section class="page" id="interior">
+        <h2>ინტერიერი</h2>
+
+        <div class="interior-grid">
+
+            <div class="interior-card">
+                <video src="./ინტერიერი/WhatsApp Video 2026-05-04 at 4.29.00 PM (1).mp4" controls></video>
+                <h3>_...ინტერიერი..._</h3>
+            </div>
+
+
+
+            <button class="back" onclick="showPage('menu')">← უკან დაბრუნება</button>
+    </section>
+
+
+
+
+    <section class="page" id="location">
+        <h2>მდებარეობა</h2>
+
+        <div class="location-box">
+
+            <h3>ჩვენი მისამართი 📍</h3>
+            <p>თბილისი, ვარკეთილი / ვაზისუბანი</p>
+
+            <!-- Google Map -->
+            <iframe src="https://www.google.com/maps?q=Tbilisi&output=embed" allowfullscreen="" loading="++">
+            </iframe>
+
+            <a href="https://maps.app.goo.gl/NA5UyGMoxwrQghkz7" target="_blank" class="map-btn">
+                გახსნა Google Maps-ში
+            </a>
+
+        </div>
+
+        <button class="back" onclick="showPage('menu')">← უკან დაბრუნება</button>
+    </section>
+
+
+
+
+
+
+
+    <a href="tel:+995593522006" class="call-btn">☎</a>
+    <script src="script.js"></script>
+</body>
+
+</html>
